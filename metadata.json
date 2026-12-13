@@ -1,0 +1,8 @@
+{
+  "name": "Davr Innovation School",
+  "description": "Qo'qon shahridagi 0–11 sinfli xususiy maktab: tayyorlov guruhi, arab, ingliz va rus tillari, IT, mental arifmetika va 3 mahal ovqat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

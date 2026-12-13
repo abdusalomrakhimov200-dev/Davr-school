@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Davr Innovation School">
+  <rect width="512" height="512" rx="112" fill="#14532d"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#b7791f" stroke-width="10" stroke-opacity="0.55"/>
+  <path d="M168 136h92c78 0 132 48 132 120s-54 120-132 120h-92V136zm48 44v152h42c51 0 84-30 84-76s-33-76-84-76h-42z" fill="#f7f5ef"/>
+  <circle cx="356" cy="148" r="16" fill="#e0b25a"/>
+</svg>
